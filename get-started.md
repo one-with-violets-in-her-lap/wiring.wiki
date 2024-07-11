@@ -87,5 +87,5 @@ async def start_bots():
 asyncio.run(start_bots())
 ```
 
-that's all. check out [methods section](./methods.md) to see what the bot can do
-and also [events section](./events.md)
+that's all. check out [methods section](/methods) to see what the bot can do
+and also [events section](/events)
