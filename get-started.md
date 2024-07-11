@@ -1,5 +1,3 @@
-# get started
-
 ## installation
 
 install the base library:
