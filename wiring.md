@@ -1,4 +1,4 @@
-# wiring docs
+# links
 
 - [get started](./get-started.md)
 - [methods](./methods.md)
